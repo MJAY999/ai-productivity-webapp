@@ -66,7 +66,7 @@ function TaskPlanner() {
       <div className="grid gap-6 xl:grid-cols-2">
         <Panel title="Plan details">
           <form onSubmit={onSubmit} noValidate className="grid gap-4">
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-[1fr_1fr_1.4fr]">
               <Field id="plan-type" label="Plan type">
                 <select
                   id="plan-type"
